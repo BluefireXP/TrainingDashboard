@@ -1,0 +1,136 @@
+body {
+  background: black;
+  color: rgb(255, 255, 255);
+  font-family: Arial;
+  padding: 12px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 14px 16px 14px 24px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.card h1 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 6px 0 10px;
+}
+
+#workout {
+  color: red;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#pullVolume {
+  color: #00f3ff;
+  font-weight: bold;
+  text-shadow: 0 0 12px rgba(0, 243, 255, 0.75);
+}
+
+#dipVolume {
+  color: #ff9f00;
+  font-weight: bold;
+  text-shadow: 0 0 12px rgba(255, 159, 0, 0.75);
+}
+
+#weeklyTotal {
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.45);
+}
+
+#recoveryStatus {
+  font-weight: bold;
+  font-size: 22px;
+  margin-top: 4px;
+}
+
+.recovery-extreme {
+  color: #ff3377;
+  text-shadow: 0 0 15px rgba(255, 51, 119, 0.7);
+}
+
+.recovery-bad {
+  color: #ff9933;
+  text-shadow: 0 0 15px rgba(255, 153, 51, 0.7);
+}
+
+.recovery-ok {
+  color: #ffff66;
+  text-shadow: 0 0 15px rgba(255, 255, 102, 0.7);
+}
+
+.recovery-good {
+  color: #6eff6e;
+  text-shadow: 0 0 15px rgba(110, 255, 110, 0.7);
+}
+
+.recovery-rest {
+  color: #aaa;
+  text-shadow: 0 0 8px rgba(170, 170, 170, 0.5);
+}
+
+.card::before {
+  content: "•";
+  position: absolute;
+  left: 10px;
+  top: 14px;
+  color: white;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.charts-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.chart-container {
+  flex: 1 1 320px;
+  max-width: 340px;
+  margin: 8px 0;
+  padding: 0;
+}
+
+.chart-container h2 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+#progressChart,
+#dipsChart {
+  display: block;
+  width: 100%;
+  height: 200px;
+  margin: 0 auto;
+}
+
+.red {
+  background: darkred;
+}
+.good {
+  color: lime;
+}
+
+.medium {
+  color: orange;
+}
+
+.low {
+  color: red;
+}
