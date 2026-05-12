@@ -1,3 +1,4 @@
+alert("SCRIPT GELADEN");
 const csvUrl =
   "https://docs.google.com/spreadsheets/d/16lAZD9jWNTkQLoEnL6TkqRcVhBLoQeps2S-eT-sV8wo/export?format=csv&gid=0";
 let progressChart, dipsChart;
