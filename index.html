@@ -5,17 +5,17 @@
     <meta charset="UTF-8">
     <title>Training Dashboard</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Alte stabile Chart.js Version -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@2.9.4"></script>
 </head>
 
 <body>
 
-    <h1 class="dashboard-title">Training Dashboard</h1>
     <div class="card">
-        <h1>Workout Today</h1>
+        <h1>Workout Heute</h1>
         <p id="workout">Lädt...</p>
     </div>
-
-
 
     <div class="card">
         <h1>Recovery</h1>
@@ -28,17 +28,17 @@
         <p id="dipVolume">Lädt...</p>
         <p id="weeklyTotal">Lädt...</p>
     </div>
-    <div class="charts-row">
-      <div class="chart-container">
-          <h2>Pull Ups Weight Progress</h2>
-          <canvas id="progressChart"></canvas>
-      </div>
-      <div class="chart-container">
-          <h2>Dips Weight Progress</h2>
-          <canvas id="dipsChart"></canvas>
-      </div>
+
+    <div class="chart-container">
+        <h2>Pull Ups Weight</h2>
+        <canvas id="progressChart"></canvas>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <div class="chart-container">
+        <h2>Dips Weight</h2>
+        <canvas id="dipsChart"></canvas>
+    </div>
+
     <script src="script.js"></script>
 
 </body>
