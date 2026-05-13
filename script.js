@@ -92,9 +92,11 @@ function loadData() {
         var pullWeight = Number(cols[5]);
         var dipWeight = Number(cols[6]);
 
-        labels.push(dateStr);
-        pullWeights.push(pullWeight);
-        dipWeights.push(dipWeight);
+        if (pullWeight > 0 && dipWeight > 0) {
+          labels.push(dateStr);
+          pullWeights.push(pullWeight);
+          dipWeights.push(dipWeight);
+        }
 
         var d = parseDate(dateStr);
         d.setHours(0, 0, 0, 0);

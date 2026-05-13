@@ -11,7 +11,7 @@
 </head>
 
 <body>
-
+<h1 class="dashboard-title">Training Dashboard <span id="marked">Strength</span></h1>
     <div class="card">
         <h1>Workout Heute</h1>
         <p id="workout">Lädt...</p>
@@ -29,14 +29,15 @@
         <p id="weeklyTotal">Lädt...</p>
     </div>
 
-    <div class="chart-container">
-        <h2>Pull Ups Weight</h2>
-        <canvas id="progressChart"></canvas>
-    </div>
-
-    <div class="chart-container">
-        <h2>Dips Weight</h2>
-        <canvas id="dipsChart"></canvas>
+    <div class="charts-row">
+      <div class="chart-container">
+          <h2>Pull Ups Weight</h2>
+          <canvas id="progressChart"></canvas>
+      </div>
+      <div class="chart-container">
+          <h2>Dips Weight</h2>
+          <canvas id="dipsChart"></canvas>
+      </div>
     </div>
 
     <script src="script.js"></script>

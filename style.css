@@ -4,7 +4,10 @@ body {
   font-family: Arial;
   padding: 12px;
 }
-
+#marked {
+  color: #00f3ff;
+  text-shadow: 0 0 12px rgba(0, 243, 255, 0.75);
+}
 .card {
   background: rgba(255, 255, 255, 0.08);
   padding: 14px 16px 14px 24px;
@@ -14,7 +17,7 @@ body {
 }
 
 .dashboard-title {
-  font-size: 28px;
+  font-size: 36px;
   margin: 0 0 16px;
   text-align: center;
 }
@@ -96,15 +99,26 @@ body {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+  align-items: stretch;
   justify-content: center;
   margin-bottom: 10px;
 }
 
+@media (max-width: 520px) {
+  .chart-container {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
 .chart-container {
-  flex: 1 1 320px;
-  max-width: 340px;
+  flex: 1 1 calc(50% - 6px);
+  min-width: 280px;
+  max-height: 320px;
   margin: 8px 0;
   padding: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .chart-container h2 {
@@ -116,7 +130,9 @@ body {
 #dipsChart {
   display: block;
   width: 100%;
-  height: 200px;
+  flex: 1;
+  min-height: 180px;
+  max-height: 240px;
   margin: 0 auto;
 }
 
